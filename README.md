@@ -1,4 +1,4 @@
-# HelmholtzAI_QC_Introduction
+# AI Consultants Retreat 2026 - Introduction to Quantum Computing 
 An introduction to quantum computing for AI scientists.
 
 The notebook contains:
