@@ -21,7 +21,4 @@ conda activate penny
 
 We actually only need these four python libraries that can be installed with pip. As long as these are available the notebook should work.
 
-pip install pennylane
-pip install matplotlib
-pip install ipykernel
-pip install scikit-learn
+pip install pennylane matplotlib ipykernel scikit-learn
