@@ -8,10 +8,10 @@ The notebook contains:
 - An explanation of Grover search.
 - An introdution to quantum machine learning with a simple classifier.
 
-The main source of this notebook are the documentation and tutorials of [Pennylane](https://pennylane.ai/), the QC library of Xanadu.
+The main source of this notebook are the documentation and tutorials of [Pennylane](https://pennylane.ai/), the quantum computing library of Xanadu (A Canadian quantum computing startup).
 
 # Setup
-You need to setup a proper python interpreter for the jupyter notebook. Here I give you an example with condaforge
+You need to setup a proper python interpreter for the jupyter notebook in VSCode, PyCharm, etc. Here I give you an example with condaforge:
 
 conda create -n penny python=3.12
 or
@@ -19,6 +19,6 @@ mamba create -n penny python=3.12
 
 conda activate penny
 
-We actually only need these four python libraries that can be installed with pip. As long as these are available the notebook should work.
+We actually only need the following five python libraries that can be installed with pip. As long as these are available the notebook should work.
 
-pip install pennylane matplotlib ipykernel scikit-learn
+pip install pennylane matplotlib ipykernel scikit-learn tqdm
